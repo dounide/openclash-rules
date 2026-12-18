@@ -10,7 +10,7 @@ const CUSTOM_RULES = [
   `DOMAIN-SUFFIX,agentrouter.org,${AUTO_GROUP}`,
   // `DOMAIN-SUFFIX,anyrouter.top,${AUTO_GROUP}`,
   // `DOMAIN-SUFFIX,agentrouter.org,${PROXY_GROUP}`,
-  "DOMAIN,invite.linuxdo.org,DIRECT", // LinuxDo邀请链接
+  "DOMAIN-SUFFIX,invite.linuxdo.org,DIRECT", // LinuxDo邀请链接
   `DOMAIN-SUFFIX,51cg.fun,${PROXY_GROUP}`,
   `DOMAIN-SUFFIX,cg51.com,${PROXY_GROUP}`,
   `DOMAIN-SUFFIX,missav.ai,${PROXY_GROUP}`,
